@@ -1,0 +1,166 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/classmateoverlay">
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        
+        <ImageView
+            android:id="@+id/cover"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"
+            android:layout_gravity="center" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/name"
+            android:text="Harry Potter"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:paddingVertical="2dp"
+            android:gravity="center"
+            android:textColor="#FFD700"
+            android:fontFamily="@font/cormorant"
+            android:layout_marginBottom="16dp"/>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="#312E81">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/house"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/species"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/gender"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/dob"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/ancestry"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/eye"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/hair"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/patronus"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/actor"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="#1E1B4B">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:text="Wand Details"
+                    android:textStyle="bold"
+                    android:layout_gravity="center"
+                    android:textColor="#FACC15"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/wandWood"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/wandCore"/>
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFD700"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/cormorant"
+                    android:id="@+id/wandLength"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+
+    </LinearLayout>
+    
+</ScrollView>

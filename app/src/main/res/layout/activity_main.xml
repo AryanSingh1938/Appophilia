@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/house_bg"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/cormorant"
+        android:shadowColor="#FACC15"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="12"
+        android:text="Select Your House"
+        android:textAlignment="center"
+        android:textColor="#FFD700"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/gryffindor_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/ripple_btn"
+        android:fontFamily="@font/cinzelmedium"
+        android:text="Gryffindor"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        app:backgroundTint="@null" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/slytherin_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/ripple_btn"
+        android:fontFamily="@font/cinzelmedium"
+        android:text="Slytherin"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        app:backgroundTint="@null" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/ravenclaw_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="15dp"
+        android:background="@drawable/ripple_btn"
+        android:fontFamily="@font/cinzelmedium"
+        android:text="Ravenclaw"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        app:backgroundTint="@null" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/hufflepuff_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/ripple_btn"
+        android:fontFamily="@font/cinzelmedium"
+        android:text="Hufflepuff"
+        android:textColor="#FFD700"
+        android:textSize="20sp"
+        app:backgroundTint="@null" />
+
+</LinearLayout>
